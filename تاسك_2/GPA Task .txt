@@ -1,0 +1,39 @@
+ for(int s=0;s<=10;s++){
+       System.out.println("Enter your scouor ");
+
+ double scour =input.nextDouble();
+
+ if(scour <50)
+ {
+     System.out.println("Your GPA ==> F");
+    
+ }
+ else if(scour >=50&& scour<=60)
+ {
+         System.out.println("Your GPA ==> D");
+        
+ }
+ else if(scour >60 && scour <=70)
+ {
+         System.out.println("Your GPA ==> C");
+      
+ }
+ else if(scour>70&&scour<=85)
+ {
+         System.out.println("Your GPA ==> B");
+       
+ }
+ else if(scour>85&&scour<=100)
+ {
+         System.out.println("Your GPA ==> A");
+     
+
+ }
+ else 
+ {
+     System.out.println("not vaild scour");
+     break;
+   
+ }
+
+ }

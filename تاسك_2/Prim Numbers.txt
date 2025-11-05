@@ -1,0 +1,25 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner input=new Scanner(System.in);
+
+int x =input.nextInt();
+for(int j =2;j<=x;j++)
+{
+boolean o=true;
+for(int i =2;i<=j/2;i++)
+{
+if(j%i ==0)
+{
+ o=false;
+ break;
+}
+}
+if(o)
+{
+System.out.print(j+" ");
+}
+}
+}
+}
