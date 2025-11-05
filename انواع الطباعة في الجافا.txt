@@ -1,0 +1,6 @@
+System.out.print();
+// بتطبع من غير ما تنزل سطر جديد
+System.out.println();
+// بتطبع وتنزل سطر جديد
+System.out.printf();
+// بتستخدم التنسيق في الطباعة
